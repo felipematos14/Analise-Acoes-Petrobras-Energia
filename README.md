@@ -42,7 +42,7 @@ Projeto de análise de séries temporais com Python. Ele compara o desempenho da
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/Analise-Acoes-Petrobras-Energia.git
+   git clone https://github.com/felipematos14/Analise-Acoes-Petrobras-Energia.git
    ```
 2. Abra o notebook no Jupyter ou no Google Colab.
 3. Mantenha a planilha `Dados_Empresas_Energia.xlsx` na mesma pasta do notebook e execute as células em ordem.
